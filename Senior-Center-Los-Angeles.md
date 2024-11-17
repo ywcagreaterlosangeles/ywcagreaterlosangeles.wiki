@@ -1,0 +1,3 @@
+YWCA Greater Los Angeles operates a welcoming Senior Center in Los Angeles, dedicated to enhancing the quality of life for older adults. The center offers a wide range of programs, including health and wellness activities, social engagement opportunities, educational workshops, and support services. Designed to foster a sense of community and belonging, it provides seniors with a safe, inclusive environment to stay active and connected.
+For more information please visit:
+**[https://www.ywcagla.org/senior-services](https://www.ywcagla.org/senior-services)**
